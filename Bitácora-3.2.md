@@ -1,0 +1,2 @@
+Se logró. Después de dedicarle mas tiempo y hacer preguntas a compañeros, pude entender mejor como es que funcionaban los comandos de detección de colores y pude colocar los valores correspondientes para que detecte a los patos amarillos, y de esta manera completar la misión.
+Se despide, el Avatar.
